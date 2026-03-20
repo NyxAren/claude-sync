@@ -12,7 +12,7 @@ No extra dependencies. No server. Just one private git repo.
 
 ```bash
 # 1. Add the marketplace
-claude plugin marketplace add github:NyxAren/claude-sync
+claude plugin marketplace add NyxAren/claude-sync
 
 # 2. Install the plugin
 claude plugin install claude-sync
