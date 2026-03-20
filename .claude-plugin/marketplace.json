@@ -1,11 +1,18 @@
 {
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "claude-sync",
   "description": "A marketplace for claude-sync plugin",
+  "owner": {
+    "name": "NyxAren",
+    "email": "me@nyxaren.io"
+  },
   "plugins": [
     {
       "name": "claude-sync",
       "description": "Sync your Claude Code settings, plugins, and commands across machines using any git remote",
-      "source": ".."
+      "source": ".",
+      "category": "productivity",
+      "homepage": "https://github.com/NyxAren/claude-sync"
     }
   ]
 }
