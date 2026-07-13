@@ -1,7 +1,7 @@
 {
   "name": "claude-sync",
   "description": "Sync your Claude Code settings, plugins, and commands across machines using any git remote",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "author": {
     "name": "NyxAren",
     "email": "me@nyxaren.io"
